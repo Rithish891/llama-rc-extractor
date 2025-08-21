@@ -1,0 +1,42 @@
+{
+  "name": "rc-data-extractor",
+  "version": "1.0.0",
+  "description": "A production-ready API service for extracting structured data from Registration Certificate (RC) images using OCR and LLM processing",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "node dist/index.js",
+    "dev": "nodemon src/index.ts",
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "lint": "echo \"No linter configured\"",
+    "prebuild": "npm run clean"
+  },
+  "keywords": [
+    "ocr",
+    "llm",
+    "registration-certificate",
+    "data-extraction",
+    "api",
+    "express",
+    "typescript"
+  ],
+  "author": "Rithish Jakkireddy",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^4.21.0",
+    "multer": "^2.0.2",
+    "sharp": "^0.34.3",
+    "tesseract.js": "^6.0.1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^4.17.21",
+    "@types/multer": "^2.0.0",
+    "@types/node": "^24.3.0",
+    "nodemon": "^3.1.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
